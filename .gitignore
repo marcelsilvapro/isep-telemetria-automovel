@@ -1,0 +1,30 @@
+# Node.js / Node-RED local
+node_modules/
+npm-debug.log*
+.env
+settings.js
+flows_cred.json
+
+# Base de dados local em execução e exports gerados
+*.db-journal
+*.db-wal
+*.db-shm
+session_*_telemetry.csv
+*.pdf.tmp
+
+# Build / IDEs (AVR / PlatformIO / Arduino / VS Code)
+.pio/
+build/
+Debug/
+Release/
+*.hex
+*.elf
+*.o
+*.d
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
